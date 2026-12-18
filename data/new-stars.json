@@ -1,20 +1,4 @@
 {
-  "count": 1,
-  "repos": [
-    {
-      "full_name": "grape-dev/grape",
-      "html_url": "https://github.com/grape-dev/grape",
-      "description": "AI Native DevOps —— Turn Any Git Project into an AI-Driven Development Workflow with One Click",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 3022,
-      "forks_count": 27,
-      "archived": false,
-      "updated_at": "2026-12-17T03:54:47Z",
-      "owner": {
-        "login": "grape-dev",
-        "type": "Organization"
-      }
-    }
-  ]
+  "count": 0,
+  "repos": []
 }
