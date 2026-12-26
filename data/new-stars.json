@@ -1,32 +1,40 @@
 {
-  "count": 1,
+  "count": 2,
   "repos": [
     {
-      "full_name": "LewisOrton/tailremote",
-      "html_url": "https://github.com/LewisOrton/tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "language": "C",
+      "full_name": "MemPalace/mempalace",
+      "html_url": "https://github.com/MemPalace/mempalace",
+      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "language": "Python",
       "topics": [
-        "hevc",
-        "hyprland",
-        "linux",
-        "low-latency",
-        "macos",
-        "omarchy",
-        "remote-desktop",
-        "screen-sharing",
-        "self-hosted",
-        "tailscale",
-        "virtual-display",
-        "webrtc",
-        "windows"
+        "ai",
+        "chromadb",
+        "llm",
+        "mcp",
+        "memory",
+        "python"
       ],
-      "stargazers_count": 16346,
-      "forks_count": 1375,
+      "stargazers_count": 61149,
+      "forks_count": 7714,
       "archived": false,
-      "updated_at": "2026-12-25T04:03:07Z",
+      "updated_at": "2026-12-26T03:37:02Z",
       "owner": {
-        "login": "LewisOrton",
+        "login": "MemPalace",
+        "type": "Organization"
+      }
+    },
+    {
+      "full_name": "yetone/alma",
+      "html_url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "topics": [],
+      "stargazers_count": 5177,
+      "forks_count": 838,
+      "archived": false,
+      "updated_at": "2026-12-26T04:02:56Z",
+      "owner": {
+        "login": "yetone",
         "type": "User"
       }
     }
