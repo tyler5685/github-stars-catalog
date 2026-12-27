@@ -15,10 +15,10 @@
         "memory",
         "python"
       ],
-      "stargazers_count": 61149,
-      "forks_count": 7714,
+      "stargazers_count": 61152,
+      "forks_count": 7719,
       "archived": false,
-      "updated_at": "2026-12-26T03:37:02Z",
+      "updated_at": "2026-12-26T22:42:52Z",
       "owner": {
         "login": "MemPalace",
         "type": "Organization"
@@ -30,10 +30,10 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
       "topics": [],
-      "stargazers_count": 5177,
-      "forks_count": 838,
+      "stargazers_count": 6223,
+      "forks_count": 995,
       "archived": false,
-      "updated_at": "2026-12-26T04:02:56Z",
+      "updated_at": "2026-12-27T03:44:57Z",
       "owner": {
         "login": "yetone",
         "type": "User"
@@ -59,10 +59,10 @@
         "webrtc",
         "windows"
       ],
-      "stargazers_count": 16821,
-      "forks_count": 1434,
+      "stargazers_count": 17660,
+      "forks_count": 1492,
       "archived": false,
-      "updated_at": "2026-12-26T04:02:03Z",
+      "updated_at": "2026-12-27T03:43:26Z",
       "owner": {
         "login": "LewisOrton",
         "type": "User"
@@ -84,10 +84,10 @@
         "skills",
         "vibe-coding"
       ],
-      "stargazers_count": 24678,
-      "forks_count": 2545,
+      "stargazers_count": 24738,
+      "forks_count": 2548,
       "archived": false,
-      "updated_at": "2026-12-26T03:43:53Z",
+      "updated_at": "2026-12-27T03:44:14Z",
       "owner": {
         "login": "KKKKhazix",
         "type": "User"
@@ -99,10 +99,10 @@
       "description": "AI Native DevOps —— Turn Any Git Project into an AI-Driven Development Workflow with One Click",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 3281,
-      "forks_count": 28,
+      "stargazers_count": 3290,
+      "forks_count": 29,
       "archived": false,
-      "updated_at": "2026-12-26T02:02:47Z",
+      "updated_at": "2026-12-27T01:49:27Z",
       "owner": {
         "login": "grape-dev",
         "type": "Organization"
@@ -114,10 +114,10 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "topics": [],
-      "stargazers_count": 14996,
-      "forks_count": 1932,
+      "stargazers_count": 15020,
+      "forks_count": 1936,
       "archived": false,
-      "updated_at": "2026-12-26T04:02:00Z",
+      "updated_at": "2026-12-27T03:39:01Z",
       "owner": {
         "login": "shihabal3amri",
         "type": "User"
@@ -150,10 +150,10 @@
         "veo-3",
         "video-generation"
       ],
-      "stargazers_count": 2578,
-      "forks_count": 329,
+      "stargazers_count": 2607,
+      "forks_count": 331,
       "archived": false,
-      "updated_at": "2026-12-26T00:48:51Z",
+      "updated_at": "2026-12-27T03:45:03Z",
       "owner": {
         "login": "ffroliva",
         "type": "User"
@@ -176,10 +176,10 @@
         "trilingual",
         "vanilla-javascript"
       ],
-      "stargazers_count": 2389,
-      "forks_count": 492,
+      "stargazers_count": 2409,
+      "forks_count": 496,
       "archived": false,
-      "updated_at": "2026-12-26T03:55:56Z",
+      "updated_at": "2026-12-27T03:13:34Z",
       "owner": {
         "login": "HRuiCcc",
         "type": "User"
@@ -204,10 +204,10 @@
         "swiftui",
         "system-customization"
       ],
-      "stargazers_count": 3857,
+      "stargazers_count": 3908,
       "forks_count": 558,
       "archived": false,
-      "updated_at": "2026-12-26T03:05:56Z",
+      "updated_at": "2026-12-27T03:41:04Z",
       "owner": {
         "login": "Kianuni",
         "type": "User"
@@ -256,10 +256,10 @@
         "macos",
         "windows"
       ],
-      "stargazers_count": 52343,
-      "forks_count": 4999,
+      "stargazers_count": 52587,
+      "forks_count": 5025,
       "archived": false,
-      "updated_at": "2026-12-26T03:59:37Z",
+      "updated_at": "2026-12-27T03:43:42Z",
       "owner": {
         "login": "yetone",
         "type": "User"
@@ -289,10 +289,10 @@
         "carplay",
         "headunit"
       ],
-      "stargazers_count": 1662,
+      "stargazers_count": 1661,
       "forks_count": 244,
       "archived": false,
-      "updated_at": "2026-12-26T03:21:55Z",
+      "updated_at": "2026-12-26T14:45:29Z",
       "owner": {
         "login": "shilapi",
         "type": "User"
@@ -321,10 +321,10 @@
         "web-scraper",
         "web-scraping"
       ],
-      "stargazers_count": 25580,
-      "forks_count": 768,
+      "stargazers_count": 25612,
+      "forks_count": 772,
       "archived": false,
-      "updated_at": "2026-12-26T03:57:53Z",
+      "updated_at": "2026-12-27T02:36:59Z",
       "owner": {
         "login": "lexmount",
         "type": "Organization"
@@ -347,10 +347,10 @@
         "open-source",
         "privacy"
       ],
-      "stargazers_count": 39560,
-      "forks_count": 2689,
+      "stargazers_count": 39579,
+      "forks_count": 2690,
       "archived": false,
-      "updated_at": "2026-12-26T02:50:26Z",
+      "updated_at": "2026-12-27T03:41:32Z",
       "owner": {
         "login": "AdguardTeam",
         "type": "Organization"
@@ -370,10 +370,10 @@
         "ruleset",
         "vless"
       ],
-      "stargazers_count": 6956,
-      "forks_count": 1437,
+      "stargazers_count": 6955,
+      "forks_count": 1438,
       "archived": false,
-      "updated_at": "2026-12-26T03:27:44Z",
+      "updated_at": "2026-12-27T02:22:38Z",
       "owner": {
         "login": "Aethersailor",
         "type": "User"
@@ -393,10 +393,10 @@
         "swiftui",
         "testing"
       ],
-      "stargazers_count": 2366,
+      "stargazers_count": 2367,
       "forks_count": 370,
       "archived": false,
-      "updated_at": "2026-12-25T22:40:28Z",
+      "updated_at": "2026-12-27T02:28:01Z",
       "owner": {
         "login": "seanhowarthdev",
         "type": "User"
@@ -411,10 +411,10 @@
         "account-manager",
         "antigravity"
       ],
-      "stargazers_count": 35889,
-      "forks_count": 3721,
+      "stargazers_count": 35907,
+      "forks_count": 3722,
       "archived": false,
-      "updated_at": "2026-12-26T03:47:41Z",
+      "updated_at": "2026-12-27T02:53:04Z",
       "owner": {
         "login": "lbjlaq",
         "type": "User"
@@ -440,7 +440,7 @@
         "pricing"
       ],
       "stargazers_count": 168,
-      "forks_count": 10,
+      "forks_count": 11,
       "archived": false,
       "updated_at": "2026-12-22T05:31:00Z",
       "owner": {
@@ -463,10 +463,10 @@
         "springboot",
         "vue"
       ],
-      "stargazers_count": 41171,
-      "forks_count": 8790,
+      "stargazers_count": 41176,
+      "forks_count": 8791,
       "archived": false,
-      "updated_at": "2026-12-26T03:43:06Z",
+      "updated_at": "2026-12-27T02:17:31Z",
       "owner": {
         "login": "YunaiV",
         "type": "User"
@@ -486,10 +486,10 @@
         "l10n",
         "localization"
       ],
-      "stargazers_count": 8151,
+      "stargazers_count": 8150,
       "forks_count": 174,
       "archived": false,
-      "updated_at": "2026-12-26T03:58:34Z",
+      "updated_at": "2026-12-27T03:42:08Z",
       "owner": {
         "login": "antigravity-cn-community",
         "type": "Organization"
@@ -511,7 +511,7 @@
       "stargazers_count": 2988,
       "forks_count": 318,
       "archived": false,
-      "updated_at": "2026-12-25T14:47:40Z",
+      "updated_at": "2026-12-26T14:49:26Z",
       "owner": {
         "login": "ArcSurge",
         "type": "User"
@@ -543,10 +543,10 @@
         "tauri",
         "wsl-support"
       ],
-      "stargazers_count": 164084,
-      "forks_count": 10626,
+      "stargazers_count": 164285,
+      "forks_count": 10646,
       "archived": false,
-      "updated_at": "2026-12-26T03:59:16Z",
+      "updated_at": "2026-12-27T03:37:28Z",
       "owner": {
         "login": "farion1231",
         "type": "User"
@@ -575,10 +575,10 @@
         "tdd",
         "trae"
       ],
-      "stargazers_count": 8777,
-      "forks_count": 813,
+      "stargazers_count": 8774,
+      "forks_count": 814,
       "archived": false,
-      "updated_at": "2026-12-26T02:08:16Z",
+      "updated_at": "2026-12-26T13:28:14Z",
       "owner": {
         "login": "jnMetaCode",
         "type": "User"
@@ -606,10 +606,10 @@
         "taiwan-stock",
         "us-stock"
       ],
-      "stargazers_count": 78751,
-      "forks_count": 60405,
+      "stargazers_count": 78819,
+      "forks_count": 60430,
       "archived": false,
-      "updated_at": "2026-12-26T03:47:00Z",
+      "updated_at": "2026-12-27T03:14:50Z",
       "owner": {
         "login": "ZhuLinsen",
         "type": "User"
@@ -636,10 +636,10 @@
         "rag",
         "state-management"
       ],
-      "stargazers_count": 70993,
-      "forks_count": 8503,
+      "stargazers_count": 71023,
+      "forks_count": 8510,
       "archived": false,
-      "updated_at": "2026-12-26T03:46:01Z",
+      "updated_at": "2026-12-27T03:25:57Z",
       "owner": {
         "login": "mem0ai",
         "type": "Organization"
@@ -665,10 +665,10 @@
         "resources",
         "software"
       ],
-      "stargazers_count": 506347,
-      "forks_count": 57751,
+      "stargazers_count": 506491,
+      "forks_count": 57804,
       "archived": false,
-      "updated_at": "2026-12-26T03:57:52Z",
+      "updated_at": "2026-12-27T03:46:00Z",
       "owner": {
         "login": "public-apis",
         "type": "Organization"
@@ -680,10 +680,10 @@
       "description": "IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位偏移（IP送中）及风控分过高的痛点，并配合 Telegram 实现全球多节点“低功耗、拟真、无人值守”的自动化资产养护。",
       "language": "Shell",
       "topics": [],
-      "stargazers_count": 2706,
+      "stargazers_count": 2711,
       "forks_count": 260,
       "archived": false,
-      "updated_at": "2026-12-26T03:09:14Z",
+      "updated_at": "2026-12-26T17:25:54Z",
       "owner": {
         "login": "hotyue",
         "type": "User"
@@ -711,10 +711,10 @@
         "java",
         "screenshot"
       ],
-      "stargazers_count": 30941,
-      "forks_count": 826,
+      "stargazers_count": 30988,
+      "forks_count": 827,
       "archived": false,
-      "updated_at": "2026-12-26T04:00:16Z",
+      "updated_at": "2026-12-27T03:07:28Z",
       "owner": {
         "login": "xiaojieonly",
         "type": "User"
@@ -747,10 +747,10 @@
         "xtls",
         "xudp"
       ],
-      "stargazers_count": 43700,
-      "forks_count": 6312,
+      "stargazers_count": 43724,
+      "forks_count": 6319,
       "archived": false,
-      "updated_at": "2026-12-26T03:46:37Z",
+      "updated_at": "2026-12-27T03:18:33Z",
       "owner": {
         "login": "XTLS",
         "type": "Organization"
@@ -781,10 +781,10 @@
         "web-automation",
         "web-scraping"
       ],
-      "stargazers_count": 124364,
-      "forks_count": 13968,
+      "stargazers_count": 124446,
+      "forks_count": 13991,
       "archived": false,
-      "updated_at": "2026-12-26T03:19:37Z",
+      "updated_at": "2026-12-27T02:59:04Z",
       "owner": {
         "login": "browser-use",
         "type": "Organization"
@@ -814,10 +814,10 @@
         "xiaohongshu",
         "youtube-transcript"
       ],
-      "stargazers_count": 123673,
-      "forks_count": 11265,
+      "stargazers_count": 125298,
+      "forks_count": 11367,
       "archived": false,
-      "updated_at": "2026-12-26T03:56:17Z",
+      "updated_at": "2026-12-27T03:45:26Z",
       "owner": {
         "login": "Panniantong",
         "type": "User"
@@ -829,10 +829,10 @@
       "description": "This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring.",
       "language": "TypeScript",
       "topics": [],
-      "stargazers_count": 4909,
-      "forks_count": 1617,
+      "stargazers_count": 4910,
+      "forks_count": 1618,
       "archived": false,
-      "updated_at": "2026-12-26T03:04:21Z",
+      "updated_at": "2026-12-26T13:43:49Z",
       "owner": {
         "login": "router-for-me",
         "type": "Organization"
@@ -865,10 +865,10 @@
         "opentui",
         "token-usage"
       ],
-      "stargazers_count": 6096,
-      "forks_count": 493,
+      "stargazers_count": 6099,
+      "forks_count": 494,
       "archived": false,
-      "updated_at": "2026-12-25T22:33:41Z",
+      "updated_at": "2026-12-27T00:00:10Z",
       "owner": {
         "login": "junhoyeo",
         "type": "User"
@@ -901,10 +901,10 @@
         "openai",
         "typescript"
       ],
-      "stargazers_count": 30138,
-      "forks_count": 1729,
+      "stargazers_count": 30159,
+      "forks_count": 1730,
       "archived": false,
-      "updated_at": "2026-12-26T03:48:47Z",
+      "updated_at": "2026-12-27T03:46:08Z",
       "owner": {
         "login": "yamadashy",
         "type": "User"
@@ -950,10 +950,10 @@
         "tts",
         "video-generation"
       ],
-      "stargazers_count": 31109,
+      "stargazers_count": 31117,
       "forks_count": 4481,
       "archived": false,
-      "updated_at": "2026-12-26T03:28:07Z",
+      "updated_at": "2026-12-27T02:56:42Z",
       "owner": {
         "login": "ATH-MaaS",
         "type": "Organization"
@@ -967,10 +967,10 @@
       "topics": [
         "agent-skills"
       ],
-      "stargazers_count": 212284,
-      "forks_count": 24751,
+      "stargazers_count": 212570,
+      "forks_count": 24785,
       "archived": false,
-      "updated_at": "2026-12-26T03:52:06Z",
+      "updated_at": "2026-12-27T03:44:51Z",
       "owner": {
         "login": "anthropics",
         "type": "Organization"
@@ -986,10 +986,10 @@
         "mcp",
         "skills"
       ],
-      "stargazers_count": 50625,
-      "forks_count": 5447,
+      "stargazers_count": 50697,
+      "forks_count": 5459,
       "archived": false,
-      "updated_at": "2026-12-26T03:58:42Z",
+      "updated_at": "2026-12-27T03:44:18Z",
       "owner": {
         "login": "anthropics",
         "type": "Organization"
@@ -1008,10 +1008,10 @@
         "userscript",
         "violentmonkey"
       ],
-      "stargazers_count": 42437,
-      "forks_count": 2305,
+      "stargazers_count": 42604,
+      "forks_count": 2309,
       "archived": false,
-      "updated_at": "2026-12-26T03:59:52Z",
+      "updated_at": "2026-12-27T03:16:36Z",
       "owner": {
         "login": "maboloshi",
         "type": "User"
@@ -1032,10 +1032,10 @@
         "muse",
         "openai"
       ],
-      "stargazers_count": 61314,
-      "forks_count": 9385,
+      "stargazers_count": 61359,
+      "forks_count": 9388,
       "archived": false,
-      "updated_at": "2026-12-26T03:37:35Z",
+      "updated_at": "2026-12-27T03:21:39Z",
       "owner": {
         "login": "router-for-me",
         "type": "Organization"
@@ -1057,10 +1057,10 @@
         "kiro",
         "windsurf"
       ],
-      "stargazers_count": 22730,
-      "forks_count": 2091,
+      "stargazers_count": 22795,
+      "forks_count": 2104,
       "archived": false,
-      "updated_at": "2026-12-26T03:59:39Z",
+      "updated_at": "2026-12-27T03:13:23Z",
       "owner": {
         "login": "jlcodes99",
         "type": "User"
@@ -1085,10 +1085,10 @@
         "token-usage",
         "web-dashboard"
       ],
-      "stargazers_count": 12190,
-      "forks_count": 947,
+      "stargazers_count": 12194,
+      "forks_count": 953,
       "archived": false,
-      "updated_at": "2026-12-26T03:33:39Z",
+      "updated_at": "2026-12-27T02:34:01Z",
       "owner": {
         "login": "getagentseal",
         "type": "Organization"
@@ -1110,10 +1110,10 @@
         "vibe-design",
         "vibecoding"
       ],
-      "stargazers_count": 146389,
-      "forks_count": 15627,
+      "stargazers_count": 146854,
+      "forks_count": 15649,
       "archived": false,
-      "updated_at": "2026-12-26T04:00:00Z",
+      "updated_at": "2026-12-27T03:44:37Z",
       "owner": {
         "login": "VoltAgent",
         "type": "Organization"
@@ -1134,10 +1134,10 @@
         "voice-clone",
         "whisper"
       ],
-      "stargazers_count": 63740,
-      "forks_count": 8104,
+      "stargazers_count": 63817,
+      "forks_count": 8112,
       "archived": false,
-      "updated_at": "2026-12-26T03:56:18Z",
+      "updated_at": "2026-12-27T03:42:23Z",
       "owner": {
         "login": "jamiepine",
         "type": "User"
@@ -1164,10 +1164,10 @@
       "description": "使用ai生成多章节的长篇小说，自动衔接上下文、伏笔",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 6724,
-      "forks_count": 1165,
+      "stargazers_count": 6729,
+      "forks_count": 1166,
       "archived": false,
-      "updated_at": "2026-12-26T01:21:03Z",
+      "updated_at": "2026-12-27T03:14:24Z",
       "owner": {
         "login": "YILING0013",
         "type": "User"
@@ -1200,10 +1200,10 @@
         "web-search",
         "wechat"
       ],
-      "stargazers_count": 64797,
-      "forks_count": 25002,
+      "stargazers_count": 64837,
+      "forks_count": 25009,
       "archived": false,
-      "updated_at": "2026-12-26T03:02:28Z",
+      "updated_at": "2026-12-27T03:32:54Z",
       "owner": {
         "login": "sansan0",
         "type": "User"
@@ -1252,10 +1252,10 @@
         "tutorial-exercises",
         "tutorials"
       ],
-      "stargazers_count": 571100,
-      "forks_count": 53212,
+      "stargazers_count": 571281,
+      "forks_count": 53228,
       "archived": false,
-      "updated_at": "2026-12-26T03:08:25Z",
+      "updated_at": "2026-12-27T03:38:18Z",
       "owner": {
         "login": "codecrafters-io",
         "type": "Organization"
@@ -1279,10 +1279,10 @@
         "rerank",
         "self-hosted"
       ],
-      "stargazers_count": 54229,
-      "forks_count": 13271,
+      "stargazers_count": 54263,
+      "forks_count": 13273,
       "archived": false,
-      "updated_at": "2026-12-26T04:02:37Z",
+      "updated_at": "2026-12-27T03:37:43Z",
       "owner": {
         "login": "QuantumNous",
         "type": "Organization"
@@ -1315,10 +1315,10 @@
         "xray-install",
         "xtls-rprx-vision"
       ],
-      "stargazers_count": 22723,
+      "stargazers_count": 22736,
       "forks_count": 5561,
       "archived": false,
-      "updated_at": "2026-12-26T02:55:50Z",
+      "updated_at": "2026-12-27T03:01:07Z",
       "owner": {
         "login": "mack-a",
         "type": "User"
@@ -1351,10 +1351,10 @@
         "shadowrocket",
         "v2ray"
       ],
-      "stargazers_count": 33243,
-      "forks_count": 2181,
+      "stargazers_count": 33262,
+      "forks_count": 2185,
       "archived": false,
-      "updated_at": "2026-12-26T03:29:14Z",
+      "updated_at": "2026-12-27T03:17:27Z",
       "owner": {
         "login": "Johnshall",
         "type": "User"
@@ -1398,7 +1398,7 @@
       "stargazers_count": 5492,
       "forks_count": 328,
       "archived": false,
-      "updated_at": "2026-12-25T11:18:02Z",
+      "updated_at": "2026-12-26T16:49:02Z",
       "owner": {
         "login": "RICHQAQ",
         "type": "User"
