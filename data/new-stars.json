@@ -1,4 +1,62 @@
 {
-  "count": 0,
-  "repos": []
+  "count": 2,
+  "repos": [
+    {
+      "full_name": "daugf2527/maiyulao-cad",
+      "html_url": "https://github.com/daugf2527/maiyulao-cad",
+      "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "autocad-alternative",
+        "bom",
+        "cad",
+        "cad-automation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "deepseek",
+        "drawing-review",
+        "dwg",
+        "dwg-to-pdf",
+        "dwg-viewer",
+        "dxf",
+        "floor-plan",
+        "mcp",
+        "mcp-server",
+        "quantity-takeoff",
+        "rust",
+        "text-to-cad"
+      ],
+      "stargazers_count": 1041,
+      "forks_count": 157,
+      "archived": false,
+      "updated_at": "2026-12-28T04:07:42Z",
+      "owner": {
+        "login": "daugf2527",
+        "type": "User"
+      }
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "html_url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "stargazers_count": 131793,
+      "forks_count": 8083,
+      "archived": false,
+      "updated_at": "2026-12-28T04:10:07Z",
+      "owner": {
+        "login": "pbakaus",
+        "type": "User"
+      }
+    }
+  ]
 }
