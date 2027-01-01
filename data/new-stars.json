@@ -1,4 +1,41 @@
 {
-  "count": 0,
-  "repos": []
+  "count": 1,
+  "repos": [
+    {
+      "full_name": "maiyulao-collective/maiyulao-cad",
+      "html_url": "https://github.com/maiyulao-collective/maiyulao-cad",
+      "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "autocad-alternative",
+        "bom",
+        "cad",
+        "cad-automation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "deepseek",
+        "drawing-review",
+        "dwg",
+        "dwg-to-pdf",
+        "dwg-viewer",
+        "dxf",
+        "floor-plan",
+        "mcp",
+        "mcp-server",
+        "quantity-takeoff",
+        "rust",
+        "text-to-cad"
+      ],
+      "stargazers_count": 1235,
+      "forks_count": 191,
+      "archived": false,
+      "updated_at": "2027-01-01T04:30:44Z",
+      "owner": {
+        "login": "maiyulao-collective",
+        "type": "Organization"
+      }
+    }
+  ]
 }
